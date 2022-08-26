@@ -25,3 +25,13 @@ Gaze control
 
 Dont rush to Answer
 ![image](https://user-images.githubusercontent.com/15194725/186795699-a9cb7286-3cf9-44da-b126-23004d30fd13.png)
+
+Preventing Interruptions:
+
+![image](https://user-images.githubusercontent.com/15194725/186796577-99a04669-09b9-4ba7-97d3-5b4afad0620e.png)
+
+Invalid / offensive q
+
+![image](https://user-images.githubusercontent.com/15194725/186796601-31a14335-6d09-4419-9e13-32bebddbbfba.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186797587-544e1c93-17cf-4998-ae57-e3524ddc305f.png)
